@@ -1,0 +1,3 @@
+Observer coverage through minute 15 inclusive.
+At minute 11 the observer witnessed completed delivery for request ALPHA.
+At minute 13 the observer witnessed completed delivery for request BETA.

@@ -1,0 +1,4 @@
+Observer coverage through minute 10 inclusive.
+At minute 3 the observer recorded intake of request ALPHA.
+At minute 8 the observer recorded intake of request BETA.
+Neither delivery had been observed by the end of this log.
