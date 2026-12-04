@@ -13,3 +13,5 @@ pip install -r requirements-dev.txt
 genvm-lint check contracts/DeadlineReplay.py
 python -m pytest tests -q
 ```
+
+[StudioNet verification](LIVE_PROOFS.md) · [Submission text](SUBMISSION.md)

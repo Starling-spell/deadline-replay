@@ -1,0 +1,178 @@
+{
+  "network": "StudioNet",
+  "source_commit": "c68e1d0b5d15f7dd1e069c22861fb59ad44b8060",
+  "transactions": [
+    {
+      "step": "deploy",
+      "signer": "0xa303DC8D9684A8c8e22a56B4c49C3013cD73ca0A",
+      "nonce": "0x0",
+      "functionName": "deploy",
+      "args": [
+        "Starling-spell/deadline-replay/c68e1d0b5d15f7dd1e069c22861fb59ad44b8060/fixtures",
+        "[\"51d4e5038041c8161f677b3cfbaf0e28ea3dc0d84c1df43d12f5aa1ab87cb618\",\"8c083fd68b5cd1b29e60e78fac19a04589b4c9ab9f74d84c259104421b6c4e9c\"]",
+        5
+      ],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0xff1aa11223f2f1f66cb2abe650b697a1939a3450085cb00bb788c30f1be27950",
+      "receipt": {
+        "hash": "0xff1aa11223f2f1f66cb2abe650b697a1939a3450085cb00bb788c30f1be27950",
+        "address": "0x8D3876D171F6A559C7516FA90FBec6aa25d790d4",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 4,
+        "validator_execution_seen": true
+      }
+    },
+    {
+      "step": "log-1",
+      "signer": "0xa303DC8D9684A8c8e22a56B4c49C3013cD73ca0A",
+      "nonce": "0x1",
+      "functionName": "replay",
+      "args": [
+        1
+      ],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0x1a5b9c35f281968c85bb7540e3b04e29fcfe9fd8b9d2b2ea90b88c5c86bf0d85",
+      "receipt": {
+        "hash": "0x1a5b9c35f281968c85bb7540e3b04e29fcfe9fd8b9d2b2ea90b88c5c86bf0d85",
+        "address": "0x8D3876D171F6A559C7516FA90FBec6aa25d790d4",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    },
+    {
+      "step": "log-2",
+      "signer": "0xa303DC8D9684A8c8e22a56B4c49C3013cD73ca0A",
+      "nonce": "0x2",
+      "functionName": "replay",
+      "args": [
+        2
+      ],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0x79e346a1522690474e9239c0ae1f8d1cd9f3f88f474b5be45137b1f6b9640f74",
+      "receipt": {
+        "hash": "0x79e346a1522690474e9239c0ae1f8d1cd9f3f88f474b5be45137b1f6b9640f74",
+        "address": "0x8D3876D171F6A559C7516FA90FBec6aa25d790d4",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    }
+  ],
+  "test_faucets": [
+    {
+      "address": "0xa303DC8D9684A8c8e22a56B4c49C3013cD73ca0A",
+      "verified_balance_wei": "10000000000000000"
+    }
+  ],
+  "address": "0x8D3876D171F6A559C7516FA90FBec6aa25d790d4",
+  "source": {
+    "address": "0x8D3876D171F6A559C7516FA90FBec6aa25d790d4",
+    "source_match": true,
+    "sha256": "12862e45d624c49c3d9e95cf77e2b075e27064246b5f45a5e04f52ec6f106ea9"
+  },
+  "after_first": {
+    "progress": {
+      "observed_through": 10,
+      "remaining": 1,
+      "replayed": 1
+    },
+    "alpha": {
+      "completed_at": null,
+      "completion_slot": null,
+      "deadline": 8,
+      "request_slot": 1,
+      "requested_at": 3,
+      "status": "MISSED"
+    },
+    "beta": {
+      "completed_at": null,
+      "completion_slot": null,
+      "deadline": 13,
+      "request_slot": 1,
+      "requested_at": 8,
+      "status": "OPEN"
+    }
+  },
+  "records": {
+    "log-1": {
+      "sha256": "51d4e5038041c8161f677b3cfbaf0e28ea3dc0d84c1df43d12f5aa1ab87cb618",
+      "source": "Observer coverage through minute 10 inclusive.\nAt minute 3 the observer recorded intake of request ALPHA.\nAt minute 8 the observer recorded intake of request BETA.\nNeither delivery had been observed by the end of this log.\n",
+      "trace": {
+        "events": [
+          {
+            "id": "ALPHA",
+            "kind": "REQUEST",
+            "minute": 3
+          },
+          {
+            "id": "BETA",
+            "kind": "REQUEST",
+            "minute": 8
+          }
+        ],
+        "through": 10
+      },
+      "url": "https://raw.githubusercontent.com/Starling-spell/deadline-replay/c68e1d0b5d15f7dd1e069c22861fb59ad44b8060/fixtures/log-1.txt"
+    },
+    "log-2": {
+      "sha256": "8c083fd68b5cd1b29e60e78fac19a04589b4c9ab9f74d84c259104421b6c4e9c",
+      "source": "Observer coverage through minute 15 inclusive.\nAt minute 11 the observer witnessed completed delivery for request ALPHA.\nAt minute 13 the observer witnessed completed delivery for request BETA.\n",
+      "trace": {
+        "events": [
+          {
+            "id": "ALPHA",
+            "kind": "COMPLETE",
+            "minute": 11
+          },
+          {
+            "id": "BETA",
+            "kind": "COMPLETE",
+            "minute": 13
+          }
+        ],
+        "through": 15
+      },
+      "url": "https://raw.githubusercontent.com/Starling-spell/deadline-replay/c68e1d0b5d15f7dd1e069c22861fb59ad44b8060/fixtures/log-2.txt"
+    }
+  },
+  "final_state": {
+    "progress": {
+      "observed_through": 15,
+      "remaining": 0,
+      "replayed": 2
+    },
+    "alpha": {
+      "completed_at": 11,
+      "completion_slot": 2,
+      "deadline": 8,
+      "request_slot": 1,
+      "requested_at": 3,
+      "status": "LATE"
+    },
+    "beta": {
+      "completed_at": 13,
+      "completion_slot": 2,
+      "deadline": 13,
+      "request_slot": 1,
+      "requested_at": 8,
+      "status": "TIMELY"
+    }
+  },
+  "verified": true
+}
